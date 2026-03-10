@@ -23,7 +23,7 @@ Semua operasi dilakukan menggunakan pointer pada struktur data linked list melin
 Circular Singly Linked List adalah linked list yang **node terakhirnya menunjuk kembali ke node pertama**, sehingga membentuk lingkaran. Keuntungannya:
 - Tidak ada "akhir" — traversal dapat berputar terus.
 - Mudah menambah elemen di awal dan akhir.
-- Sangat cocok untuk tugas dasar struktur data.
+
 
 Pada program ini, saya menggunakan satu pointer saja, yaitu **tail**, yang menunjuk ke elemen terakhir.
 - **Head** otomatis adalah `tail->next`.
@@ -95,3 +95,4 @@ List: 5 10 20
 ## ✍️ Penulis
 - **Muhammad Yusuf Akbar** — Tugas Algoritma & Struktur Data  Implementasi CSLL
 - Maret @2026
+
